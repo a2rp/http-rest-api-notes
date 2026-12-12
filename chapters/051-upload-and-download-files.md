@@ -195,3 +195,7 @@ Production code should also enforce an overall request limit, validate required 
 - Authorize every private download and use safe response filenames.
 - Clean up partial uploads and avoid buffering large files in memory.
 - Document range behavior and temporary download access clearly.
+
+## References
+
+- [MDN: Sending and retrieving forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data)

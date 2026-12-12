@@ -260,3 +260,7 @@ For an empty quiz, the loop runs zero times and returns a score of `0` out of `0
 - Reliable APIs plan for retries, duplicates, invalid input, timeouts, and large files.
 - Intermediaries and browser tools are important parts of request debugging.
 - Contracts, tests, monitoring, and safe deployment practices reinforce each other.
+
+## References
+
+- [RFC 9110: HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)

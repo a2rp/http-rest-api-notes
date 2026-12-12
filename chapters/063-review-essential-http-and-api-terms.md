@@ -163,3 +163,7 @@ The routine uses exact phrases to stay simple. A real study tool could normalize
 - Methods and status codes describe intent and outcome, while headers and bodies carry metadata and data.
 - CORS, TLS, rate limits, and idempotency solve different problems.
 - Logs, metrics, and traces provide complementary views of system behavior.
+
+## References
+
+- [MDN: HTTP glossary](https://developer.mozilla.org/en-US/docs/Glossary/HTTP)

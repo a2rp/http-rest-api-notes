@@ -319,3 +319,7 @@ The version comparison and update must happen atomically in the database. The cl
 - Validate inputs, bound pagination, use stable errors, and test side effects.
 - Protect credentials and private note content in commands, logs, and test fixtures.
 - Use concurrency checks when overwriting newer data would be harmful.
+
+## References
+
+- [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md)

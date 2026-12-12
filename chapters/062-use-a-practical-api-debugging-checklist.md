@@ -209,3 +209,7 @@ This helper classifies evidence; it does not decide whether a request should be 
 - Use request IDs, logs, metrics, and traces together, with sensitive data redacted.
 - Treat timeouts as ambiguous for state-changing operations and retry safely.
 - Reproduce in a safe environment and preserve a rollback path for changes.
+
+## References
+
+- [MDN: HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)

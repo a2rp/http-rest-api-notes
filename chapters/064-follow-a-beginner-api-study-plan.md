@@ -204,3 +204,7 @@ You are ready to continue building APIs when you can:
 - Use safe test data and protect credentials in every tool and environment.
 - Treat reliability, security, documentation, and operations as parts of API design.
 - Revisit earlier chapters when a real project reveals a knowledge gap.
+
+## References
+
+- [MDN: HTTP documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP)

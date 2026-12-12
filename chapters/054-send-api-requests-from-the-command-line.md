@@ -233,3 +233,7 @@ The body is saved in `response.json`, and the status is printed separately. For 
 - Separate HTTP error responses from connection, DNS, and timeout failures.
 - Protect credentials from shell history, logs, and shared transcripts.
 - Run state-changing commands only against the intended safe environment.
+
+## References
+
+- [curl command line manual](https://curl.se/docs/manpage.html)

@@ -279,3 +279,7 @@ This is an illustrative fragment. A complete document needs top-level metadata a
 - Document error cases and required fields, not just the happy path.
 - Reuse schemas when structures truly match and provide safe, realistic examples.
 - Validate and review contract changes alongside implementation changes.
+
+## References
+
+- [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)

@@ -183,3 +183,7 @@ Attach only a sanitized minimal trace if text details are insufficient. Verify t
 - CORS controls browser access to responses and does not replace API security.
 - Cache and service workers can change what appears to be a network request.
 - Network exports can contain secrets and private data, so sanitize them before sharing.
+
+## References
+
+- [MDN: Network monitor](https://developer.mozilla.org/en-US/docs/Tools/Network_Monitor)

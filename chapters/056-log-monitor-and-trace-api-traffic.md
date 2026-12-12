@@ -188,3 +188,7 @@ The metric labels use bounded route templates rather than raw paths or user IDs.
 - Track error rates and latency percentiles, not only traffic and average duration.
 - Use bounded metric labels and avoid credentials or private payloads in telemetry.
 - Alerts should be actionable, tied to user impact, and reviewed for noise.
+
+## References
+
+- [OpenTelemetry documentation](https://opentelemetry.io/docs/)

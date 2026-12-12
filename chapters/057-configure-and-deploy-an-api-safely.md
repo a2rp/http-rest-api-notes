@@ -180,3 +180,7 @@ The log reports configuration problems but never prints the credential itself. A
 - Apply request limits, timeouts, bounded retries, and rate controls.
 - Use readiness checks, gradual deployment, monitoring, and a tested rollback plan.
 - Backups matter only when restoration has been tested.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

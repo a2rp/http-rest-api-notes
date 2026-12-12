@@ -165,3 +165,7 @@ The review helper is a teaching outline, not a complete security framework. Auth
 - Inspect all intermediaries and telemetry when debugging failures.
 - Keep secrets and private data out of URLs, logs, metrics, and shared traces.
 - Convert every API contract rule into a positive or negative test.
+
+## References
+
+- [MDN: HTTP documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP)

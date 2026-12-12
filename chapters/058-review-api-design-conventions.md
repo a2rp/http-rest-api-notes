@@ -225,3 +225,7 @@ One possible shape is `POST /payments` with validated payment intent data, a doc
 - Document stable errors, bounded pagination, and compatibility expectations.
 - Apply object-level authorization and protect retries with idempotency where needed.
 - Review the endpoint contract, security, failure modes, and operational plan before release.
+
+## References
+
+- [Zalando RESTful API Guidelines](https://opensource.zalando.com/restful-api-guidelines/)

@@ -196,3 +196,7 @@ The test database should be isolated and reset for each test. In a real suite, d
 - Make test data isolated and deterministic so tests can run in any order.
 - Use mocks for controlled failure scenarios, but retain real integration checks.
 - Keep real credentials and private data out of test fixtures and logs.
+
+## References
+
+- [Postman API testing](https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts/)
