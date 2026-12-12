@@ -146,3 +146,7 @@ The search phrase and limit are query parameters. The `Accept` header describes 
 - A fragment is generally handled by the client and is not sent to the server.
 - Use a URL builder for values and keep credentials out of URLs.
 - Next, learn how hostnames are resolved.
+
+## References
+
+- [RFC 3986: URI Generic Syntax](https://www.rfc-editor.org/rfc/rfc3986)

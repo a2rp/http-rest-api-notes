@@ -124,3 +124,7 @@ The distinction helps choose the right next debugging step instead of treating e
 - TLS, authentication, and authorization solve different problems.
 - DNS, connection, TLS, and HTTP failures occur at different stages.
 - Next, learn the general shape of an HTTP message.
+
+## References
+
+- [RFC 8446: TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446)

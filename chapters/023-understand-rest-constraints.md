@@ -120,3 +120,7 @@ Any two of those properties improve the explanation. A complete review would con
 - Code on demand is optional.
 - Describe actual API behavior instead of relying on a loose label.
 - Next, learn how to model API resources.
+
+## References
+
+- [Fielding: Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)

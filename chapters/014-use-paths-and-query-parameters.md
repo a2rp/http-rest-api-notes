@@ -160,3 +160,7 @@ The API contract must define `createdAt`, `desc`, and the maximum allowed `limit
 - Validate filters, sorting fields, and limits on the server.
 - Document repeated parameter and default behavior.
 - Next, compare the common HTTP methods.
+
+## References
+
+- [RFC 3986: URI Generic Syntax](https://www.rfc-editor.org/rfc/rfc3986)

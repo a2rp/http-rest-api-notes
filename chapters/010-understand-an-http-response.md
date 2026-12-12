@@ -164,3 +164,7 @@ This separates transport errors, HTTP errors, and parsing errors instead of trea
 - `Content-Type` tells the client how to interpret a body.
 - A successful response may have no body.
 - Next, learn how to choose and interpret HTTP headers.
+
+## References
+
+- [RFC 9110: HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)

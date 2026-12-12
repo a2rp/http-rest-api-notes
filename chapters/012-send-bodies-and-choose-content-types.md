@@ -132,3 +132,7 @@ JSON is a suitable format for this structured object. The client should serializ
 - Form-encoded, multipart, and binary bodies serve different use cases.
 - Do not parse a body when the response has no content.
 - Next, learn JSON structures in more detail.
+
+## References
+
+- [MDN: MIME types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types)

@@ -126,3 +126,7 @@ The exact request body, response statuses, and permissions belong in the API con
 - `POST`, `PUT`, `PATCH`, and `DELETE` represent different change patterns.
 - Safe and idempotent describe different properties.
 - Next, focus on `GET` and `HEAD`.
+
+## References
+
+- [RFC 9110: HTTP Methods](https://www.rfc-editor.org/rfc/rfc9110#name-methods)

@@ -136,3 +136,7 @@ The `HEAD` response should be handled without parsing a body. The `GET` response
 - `HEAD` retrieves metadata without the representation body.
 - Read responses can be cached or conditional according to server policy.
 - Next, learn how `POST` submits data.
+
+## References
+
+- [RFC 9110: GET and HEAD](https://www.rfc-editor.org/rfc/rfc9110#name-get)

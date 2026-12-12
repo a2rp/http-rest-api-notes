@@ -173,3 +173,7 @@ The empty line before the response separates request headers from any request bo
 - Headers describe message metadata; the body carries optional content.
 - `Content-Type` describes a body's media type.
 - Next, inspect request start lines and request components in more detail.
+
+## References
+
+- [RFC 9112: HTTP/1.1](https://www.rfc-editor.org/rfc/rfc9112)

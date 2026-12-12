@@ -147,3 +147,7 @@ The collection path `/books` is used to list or create books. The item path `/bo
 - A request can include a method, path, headers, and body.
 - A response includes a status and may include headers and a body.
 - The next chapter explains what APIs do in more depth.
+
+## References
+
+- [MDN: HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)

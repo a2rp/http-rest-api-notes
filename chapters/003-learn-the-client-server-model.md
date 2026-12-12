@@ -153,3 +153,7 @@ The exact authentication and response format depend on the API contract.
 - Clients can improve feedback, but servers must enforce validation and access rules.
 - HTTP messages do not automatically preserve conversational state between requests.
 - Next, trace the full request-response cycle.
+
+## References
+
+- [MDN: HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)

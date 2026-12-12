@@ -165,3 +165,7 @@ The API contract should explain whether lessons are independently addressable, h
 - Resource identifiers locate data but do not grant authorization.
 - Use consistent names and document relationships.
 - Next, design clear endpoint paths.
+
+## References
+
+- [Fielding: REST Architectural Style](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)

@@ -154,3 +154,7 @@ The client checks for a successful status, parses the JSON according to the API 
 - Headers describe request or response metadata; bodies carry optional content.
 - HTTP status codes are different from failures that happen before an HTTP response.
 - Next, inspect the parts of a URL.
+
+## References
+
+- [RFC 9110: HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)

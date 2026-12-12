@@ -142,3 +142,7 @@ The client should not parse a body blindly. It should check whether the response
 - Individual status codes and API contracts matter more than the broad class alone.
 - Check headers and bodies for useful details, but do not expose internal diagnostics.
 - Next, learn how to choose common status codes consistently.
+
+## References
+
+- [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)

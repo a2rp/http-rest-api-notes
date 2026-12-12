@@ -130,3 +130,7 @@ The correct conclusion is that the client has no API response yet. It should rep
 - DNS answers may be cached according to their TTL.
 - A name resolution failure occurs before an HTTP status response.
 - Next, learn how ports, TCP, and TLS support a connection.
+
+## References
+
+- [RFC 1034: Domain Names](https://www.rfc-editor.org/rfc/rfc1034)

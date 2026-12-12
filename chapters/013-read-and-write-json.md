@@ -182,3 +182,7 @@ The `items` property is an array of task objects. Each object follows the same s
 - Missing, null, and empty values may mean different things.
 - Use JSON libraries instead of string concatenation.
 - Next, learn how paths and query parameters locate API data.
+
+## References
+
+- [RFC 8259: JSON](https://www.rfc-editor.org/rfc/rfc8259)

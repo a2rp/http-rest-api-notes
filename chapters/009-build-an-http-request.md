@@ -169,3 +169,7 @@ The API contract would define whether `title` is required, whether other fields 
 - Encode query values and serialize JSON with appropriate libraries.
 - Keep credentials out of URLs and test only systems you are allowed to use.
 - Next, examine HTTP responses.
+
+## References
+
+- [MDN: HTTP messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages)

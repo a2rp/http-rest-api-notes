@@ -138,3 +138,7 @@ This is a partial-update design. The API contract must say that an omitted field
 - `PUT` is idempotent by definition, while `PATCH` depends on the operation.
 - Use concurrency controls to avoid overwriting newer changes.
 - Next, learn `DELETE` and methods that inspect capabilities.
+
+## References
+
+- [RFC 9110: PUT](https://www.rfc-editor.org/rfc/rfc9110#name-put)

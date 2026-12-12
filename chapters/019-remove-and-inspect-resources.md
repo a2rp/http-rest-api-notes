@@ -128,3 +128,7 @@ The server must still check the caller's permissions and return the status defin
 - `OPTIONS` can describe supported communication methods.
 - Supported does not mean authorized, and browser preflight is not authentication.
 - Next, study safe, idempotent, and cacheable method properties.
+
+## References
+
+- [RFC 9110: DELETE](https://www.rfc-editor.org/rfc/rfc9110#name-delete)

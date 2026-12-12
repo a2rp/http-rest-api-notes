@@ -155,3 +155,7 @@ The API should choose and document a consistent validation convention, especiall
 - `500`, `502`, `503`, and `504` indicate server-side or gateway problems.
 - Choose a status based on what actually happened and keep behavior consistent.
 - Next, learn REST constraints and the reasoning behind resource-oriented APIs.
+
+## References
+
+- [RFC 9110: Status Codes](https://www.rfc-editor.org/rfc/rfc9110#name-status-codes)

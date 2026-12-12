@@ -142,3 +142,7 @@ The service must still authenticate and authorize the caller if required, valida
 - `201 Created` can be paired with a `Location` header.
 - Repeating `POST` may duplicate an operation, so handle uncertain outcomes carefully.
 - Next, compare full replacement with partial updates.
+
+## References
+
+- [RFC 9110: POST](https://www.rfc-editor.org/rfc/rfc9110#name-post)

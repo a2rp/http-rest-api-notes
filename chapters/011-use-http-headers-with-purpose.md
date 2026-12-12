@@ -164,3 +164,7 @@ Accept: application/json
 - `Authorization` values are sensitive and should be redacted from logs.
 - Use standard headers where possible and document custom behavior.
 - Next, examine request bodies and content types.
+
+## References
+
+- [MDN: HTTP headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers)

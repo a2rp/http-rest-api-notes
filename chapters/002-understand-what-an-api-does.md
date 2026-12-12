@@ -164,3 +164,7 @@ This is a contract sketch, not a complete production API. A real design would al
 - A user-facing page, an API, and a database serve different roles.
 - API clarity improves integration, maintenance, and debugging.
 - Next, examine the client-server model and the path a request takes.
+
+## References
+
+- [MDN: HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)

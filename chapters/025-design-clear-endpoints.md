@@ -153,3 +153,7 @@ The `PATCH` request should include only the allowed delivery-note field. The ser
 - Avoid action names for standard CRUD operations.
 - Routes do not replace authentication or authorization.
 - Next, map CRUD operations to HTTP methods.
+
+## References
+
+- [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md)

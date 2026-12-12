@@ -105,3 +105,7 @@ This challenge shows why method choice and operation semantics matter when netwo
 - These properties are related but not interchangeable.
 - Authentication and authorization still apply to safe reads.
 - Next, study HTTP status code families.
+
+## References
+
+- [RFC 9110: Method Properties](https://www.rfc-editor.org/rfc/rfc9110#name-method-properties)
