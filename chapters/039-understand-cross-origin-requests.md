@@ -146,3 +146,7 @@ The server should ensure the origin is on an explicit allowlist. If the API uses
 - Credentialed CORS requires an explicit origin, not a wildcard.
 - CORS does not authenticate callers or replace server-side authorization.
 - Next, revisit TLS and secure transport for API data.
+
+## References
+
+- [MDN: Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)

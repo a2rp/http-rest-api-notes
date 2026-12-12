@@ -137,3 +137,7 @@ The field `priority` is optional but must be from 1 to 3 when present. What shou
 - Client validation improves feedback but does not secure the server.
 - Use safe database and output-handling practices in addition to validation.
 - Next, design consistent API errors.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

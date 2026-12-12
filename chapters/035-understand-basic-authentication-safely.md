@@ -107,3 +107,7 @@ The request used HTTPS. Is it acceptable to store the complete `Authorization` v
 - Do not hard-code or log passwords.
 - Authentication and authorization remain separate checks.
 - Next, explore bearer tokens and token formats.
+
+## References
+
+- [RFC 7617: HTTP Basic Authentication](https://www.rfc-editor.org/rfc/rfc7617)

@@ -138,3 +138,7 @@ The client should also avoid logging authorization credentials while recording t
 - Do not expose stack traces, secrets, or private data.
 - Retry only when the operation and response guidance make it safe.
 - Next, separate authentication from authorization.
+
+## References
+
+- [RFC 9457: Problem Details for HTTP APIs](https://www.rfc-editor.org/rfc/rfc9457)

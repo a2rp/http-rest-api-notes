@@ -107,3 +107,7 @@ TLS ends at a reverse proxy. Is every request automatically protected from the p
 - Secure proxy-to-application traffic according to deployment needs.
 - TLS does not replace authentication, authorization, or safe application behavior.
 - Next, study common API security risks.
+
+## References
+
+- [RFC 8446: TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446)

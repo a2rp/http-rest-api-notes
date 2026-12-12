@@ -108,3 +108,7 @@ The deployment should verify that the response body is encoded as declared, that
 - Use `Vary: Accept-Encoding` when the representation changes by encoding.
 - Compression is not encryption and does not remove response size risks.
 - Next, manage timeouts and retries.
+
+## References
+
+- [MDN: Content-Encoding header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Encoding)

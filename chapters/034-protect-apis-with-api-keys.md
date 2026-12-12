@@ -99,3 +99,7 @@ Deleting the latest copy is not enough because the credential may remain in hist
 - Never rely on a key hidden inside a public client bundle.
 - Revoke leaked keys and inspect how they were exposed.
 - Next, learn the limits and risks of Basic authentication.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

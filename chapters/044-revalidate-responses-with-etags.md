@@ -141,3 +141,7 @@ If the current representation still has that validator, the server can apply the
 - `304` and `412` represent different conditional outcomes.
 - ETags do not grant access; authentication and authorization still apply.
 - Next, learn response compression.
+
+## References
+
+- [MDN: ETag header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag)

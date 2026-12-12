@@ -142,3 +142,7 @@ The create and update bodies should follow documented schemas. The server should
 - `PUT` commonly replaces, while `PATCH` commonly changes selected fields.
 - Define permissions and validation for every operation.
 - Next, model resource relationships and nested paths.
+
+## References
+
+- [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md)

@@ -135,3 +135,7 @@ The client should respect rate limits, avoid infinite loops if a server repeats 
 - Cursor pagination uses an opaque continuation value and needs a stable order.
 - Cap page sizes and define whether totals and next-page indicators are available.
 - Next, add filtering, sorting, and search to collection requests.
+
+## References
+
+- [Zalando RESTful API Guidelines](https://opensource.zalando.com/restful-api-guidelines/)

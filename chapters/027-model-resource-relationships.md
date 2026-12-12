@@ -149,3 +149,7 @@ The related lesson collection can be fetched separately and paginated. The API m
 - Avoid unbounded embedding and paginate large related collections.
 - Validate parent-child relationships and permissions on the server.
 - Next, plan API versioning.
+
+## References
+
+- [Zalando RESTful API Guidelines](https://opensource.zalando.com/restful-api-guidelines/)

@@ -124,3 +124,7 @@ If the same key arrives with a different body, the server should follow a docume
 - Define scope, retention, conflict, and in-progress behavior in the contract.
 - An idempotency key is not authentication or authorization.
 - Next, compare HTTP versions.
+
+## References
+
+- [RFC 9110: Idempotent Methods](https://www.rfc-editor.org/rfc/rfc9110#name-idempotent-methods)

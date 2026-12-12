@@ -117,3 +117,7 @@ Should a client put the token in the URL or send it in the documented `Authoriza
 - Validate signature, algorithm, issuer, audience, time, and intended use.
 - Distinguish access, ID, and refresh tokens.
 - Next, understand OAuth and OpenID Connect flows.
+
+## References
+
+- [RFC 6750: OAuth 2.0 Bearer Token Usage](https://www.rfc-editor.org/rfc/rfc6750)

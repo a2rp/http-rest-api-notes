@@ -104,3 +104,7 @@ The application should also set appropriate expiration, rotate the session ident
 - Automatic cookie sending creates CSRF considerations.
 - Cookies do not replace authentication checks or authorization decisions.
 - Next, understand browser cross-origin requests.
+
+## References
+
+- [MDN: HTTP cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies)

@@ -124,3 +124,7 @@ The exact versioning mechanism depends on the API. The key is to preserve a pred
 - Compatible additive changes may not require a new major version.
 - Plan support windows, deprecation notices, and migration guidance.
 - Next, learn to paginate large collections.
+
+## References
+
+- [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md)

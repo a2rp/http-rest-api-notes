@@ -112,3 +112,7 @@ The API validates the token's signature or introspection result, issuer, audienc
 - Use unique state, PKCE values, and nonce where applicable.
 - Distinguish access tokens, ID tokens, and refresh tokens.
 - Next, learn how cookies and sessions carry browser context.
+
+## References
+
+- [OAuth 2.0 Authorization Framework](https://www.rfc-editor.org/rfc/rfc6749)

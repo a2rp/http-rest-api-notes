@@ -206,3 +206,7 @@ In a real gateway, authentication data may need to be forwarded securely to the 
 - Trust forwarded headers only across a configured trusted proxy chain.
 - Diagnose errors at each hop because intermediaries can create responses before application code runs.
 - Use request IDs to follow an exchange across systems, and keep credentials out of logs.
+
+## References
+
+- [MDN: HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)

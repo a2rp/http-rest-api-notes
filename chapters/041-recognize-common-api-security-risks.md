@@ -108,3 +108,7 @@ Test only systems you own or are explicitly authorized to assess. Use synthetic 
 - Maintain an inventory and secure integrations and deployments.
 - Log safely and monitor for abuse.
 - Next, protect API capacity with rate limits.
+
+## References
+
+- [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)

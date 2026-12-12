@@ -189,3 +189,7 @@ For example, `application/json; charset=utf-8` and `application/json` normalize 
 - HTTP/3 uses QUIC over UDP and independent streams.
 - A protocol version can affect transport behavior without changing an endpoint's intended API contract.
 - Debug the exact exchange and negotiated version, and keep credentials out of diagnostic logs.
+
+## References
+
+- [HTTP specifications: HTTP/1.1, HTTP/2, HTTP/3](https://www.rfc-editor.org/rfc/rfc9110)

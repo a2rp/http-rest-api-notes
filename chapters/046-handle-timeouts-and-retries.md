@@ -128,3 +128,7 @@ The client should preserve the original idempotency key across attempts and avoi
 - Use bounded exponential backoff, jitter, and `Retry-After` guidance.
 - Use idempotency keys for supported non-idempotent operations.
 - Next, learn idempotency keys in detail.
+
+## References
+
+- [RFC 9110: HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)

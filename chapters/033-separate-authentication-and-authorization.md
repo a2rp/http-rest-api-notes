@@ -120,3 +120,7 @@ The server should also restrict which fields can be changed and avoid returning 
 - Client-side restrictions are not a security boundary.
 - Apply least privilege and keep credentials out of logs.
 - Next, compare API keys with other credential mechanisms.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

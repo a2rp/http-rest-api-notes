@@ -108,3 +108,7 @@ The client should also confirm that retrying the operation cannot duplicate a st
 - Use bounded retries, exponential backoff, and jitter.
 - Rate limiting complements authentication, authorization, and validation.
 - Next, learn HTTP caching.
+
+## References
+
+- [RFC 6585: Additional HTTP Status Codes (429)](https://www.rfc-editor.org/rfc/rfc6585)

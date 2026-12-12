@@ -118,3 +118,7 @@ The API must document the filter names and sort rules, validate the values, cap 
 - Use stable ordering with pagination and cap expensive requests.
 - Keep secrets and highly sensitive data out of URLs.
 - Next, validate API inputs consistently.
+
+## References
+
+- [Zalando RESTful API Guidelines](https://opensource.zalando.com/restful-api-guidelines/)

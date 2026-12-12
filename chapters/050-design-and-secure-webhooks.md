@@ -210,3 +210,7 @@ The event record and durable job must be committed together, or use a transactio
 - Acknowledge only after durable acceptance, and use a queue for slow work.
 - Treat payloads as untrusted input even after signature verification.
 - Webhook senders must restrict destinations to prevent requests into private networks.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

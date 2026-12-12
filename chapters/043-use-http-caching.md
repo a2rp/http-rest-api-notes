@@ -132,3 +132,7 @@ The public list can be cached briefly if it contains no user-specific data. The 
 - `private`, `max-age`, `s-maxage`, and `Vary` influence reuse.
 - Cache policy must match data sensitivity and freshness needs.
 - Next, use entity tags for conditional requests.
+
+## References
+
+- [RFC 9111: HTTP Caching](https://www.rfc-editor.org/rfc/rfc9111)
